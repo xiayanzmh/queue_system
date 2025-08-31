@@ -1,0 +1,36 @@
+{
+  "processing_times_and_costs": {
+    "Foil": {
+      "Blade": {
+        "time_per_item_minutes": 2,
+        "cost_per_item": 2
+      },
+      "Guard": {
+        "time_per_item_minutes": 5,
+        "cost_per_item": 20
+      }
+    },
+    "Saber": {
+      "Blade": {
+        "time_per_item_minutes": 3,
+        "cost_per_item": 3
+      },
+      "Guard": {
+        "time_per_item_minutes": 6,
+        "cost_per_item": 20
+      }
+    },
+    "Epee": {
+      "Blade": {
+        "time_per_item_minutes": 2.5,
+        "cost_per_item": 4
+      },
+      "Guard": {
+        "time_per_item_minutes": 7,
+        "cost_per_item": 25
+      }
+    }
+  },
+  "currency": "USD",
+  "last_updated": "2025-01-26"
+}
